@@ -1,0 +1,83 @@
+Generación y clasificación de datos tercera entrega. 
+
+ 
+
+ 
+
+ 
+
+Felipe Castellanos Rodriguez. 
+
+Mateo Alejando Espinosa Castro. 
+
+Juan Hincapié García. 
+
+María Paula Rodriguez Diaz. 
+
+Cristian Osorio Velásquez. 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Politécnico Grancolombiano. 
+
+ 
+
+Conceptos fundamentales de programación. 
+
+ 
+
+ 
+
+Diego Roa. 
+
+ 
+
+ 
+
+7 de octubre de 2025 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Lo aprendido Durante el desarrollo del proyecto: 
+
+ 
+
+ Durante El desarrollo de este proyecto, se adquirieron una serie de conocimientos y habilidades que fueron fundamentales para fortalecer la formación como ingenieros de software. En primer lugar, se profundizó en el manejo de archivos de texto plano en Java, específicamente en la lectura, procesamiento y generación de archivos CSV. Esto incluyó la implementación de métodos para leer múltiples archivos de manera eficiente, así como la creación de archivos de salida con formatos específicos. 
+
+Además, se reforzaron habilidades en buenas prácticas de programación, como la documentación adecuada del código siguiendo los estándares de Java (por ejemplo, el uso de comentarios javadoc), la aplicación de nombres descriptivos para variables y métodos, y la organización del código en clases y métodos bien estructurados. También se aprendió a diseñar algoritmos para ordenar datos según criterios específicos, como ordenar vendedores por la cantidad de dinero recaudado o productos por la cantidad vendida. 
+
+Otro aspecto importante fue la creación de archivos de prueba pseudoaleatorios para validar el funcionamiento del programa. Esto permitió simular diferentes escenarios y asegurar que el código fuera robusto y manejara casos extremos. Finalmente, se trabajó en la implementación de un programa modular, dividiendo las funcionalidades en clases separadas con responsabilidades claras, lo que facilitó la depuración y el mantenimiento del código. 
+
+2.  Posible aplicación aplicaciones en su vida profesional de las destrezas y conocimientos adquiridos: 
+
+ 
+
+ Las habilidades y conocimientos adquiridos en este proyecto tienen una amplia aplicación en la vida profesional como ingenieros de software. En primer lugar, el manejo de archivos CSV y la generación de reportes automatizados son habilidades esenciales en muchas industrias, como finanzas, logística, ventas y análisis de datos. Por ejemplo, se podrían aplicar estas técnicas para desarrollar sistemas de gestión de inventarios, análisis de ventas o generación de informes financieros. 
+
+Además, las buenas prácticas de programación que practiqué durante el proyecto son fundamentales para trabajar en equipos de desarrollo de software. La documentación adecuada del código, el uso de nombres descriptivos y la organización modular del código son aspectos clave para facilitar la colaboración y el mantenimiento de proyectos a largo plazo. 
+
+El diseño de algoritmos eficientes para procesar y ordenar datos también es una habilidad valiosa en el desarrollo de aplicaciones que manejan grandes volúmenes de información, como sistemas de recomendación, análisis de big data o inteligencia artificial. 
+
+Finalmente, la experiencia en la creación de archivos de prueba pseudoaleatorios y la validación de casos extremos prepara para desarrollar software más robusto y confiable, lo cual es esencial en entornos profesionales donde la calidad del software es crítica. 
+
+3.  Las dificultades presentadas durante el desarrollo del proyecto: 
+
+ 
+
+ El desarrollo de este proyecto no estuvo exento de desafíos. Una de las principales dificultades fue manejar la lectura y procesamiento de múltiples archivos de manera eficiente, especialmente cuando el número de vendedores o productos era desconocido. Esto requirió la implementación de algoritmos que pudieran escalar adecuadamente y manejar grandes volúmenes de datos sin comprometer el rendimiento del programa. 
+
+Otro desafío  fue asegurar que el programa fuera robusto y manejara posibles errores, como archivos con formatos o datos incorrectos. 
+
+ 
